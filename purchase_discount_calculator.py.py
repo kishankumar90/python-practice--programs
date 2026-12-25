@@ -1,4 +1,6 @@
 
+#purchase_discount_calculator
+
 amount = float(input("enter purchese amount: "))
 member= input("Are you a member?(yes/no): ").lower()
 
