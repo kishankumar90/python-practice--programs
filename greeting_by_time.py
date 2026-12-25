@@ -1,4 +1,4 @@
-# greeting_by_time
+#greeting_by_time
 
 hour = int(input("enter hour (0-23): "))
 
